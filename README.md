@@ -1,2 +1,26 @@
 # soc-detection-rules
-Sigma detection rules, log samples, and SOC triage playbooks mapped to MITRE ATT&amp;CK.
+
+Personal repository where I build and document Sigma detection rules, sample event logs, and SOC triage notes mapped to MITRE ATT&CK.
+
+## Structure
+
+- `rules/` - Sigma detection rules (`.yml`) grouped by OS and ATT&CK tactic.
+- `log-samples/` - Sample Windows and Linux event logs related to each rule.
+- `playbooks/` - Short investigation notes, common false positives, and response steps for each alert.
+
+## Workflow
+
+For each attack technique I study, I include three parts:
+
+1. **Log Sample:** What the activity looks like in Windows Security, Sysmon, or Linux logs.
+2. **Detection Rule:** A Sigma rule written to catch the behavior.
+3. **Triage Notes:** How to check if the alert is a true positive or a false positive.
+
+
+## Note
+
+All rules and log samples here are for defensive learning and lab testing only.
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
