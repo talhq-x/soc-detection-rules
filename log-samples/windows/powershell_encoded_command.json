@@ -1,0 +1,13 @@
+{
+    "EventID": 1,
+    "Channel": "Microsoft-Windows-Sysmon/Operational",
+    "UtcTime": "2026-12-16 09:42:18.314",
+    "Computer": "WORKSTATION-01.corp.local",
+    "User": "CORP\\j.doe",
+    "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "CommandLine": "powershell.exe -NoP -NonI -W Hidden -enc dwBoAG8AYQBtAGkAOwAgAGgAbwBzAHQAbgBhAG0AZQA=",
+    "CurrentDirectory": "C:\\Users\\j.doe\\Downloads\\",
+    "ParentImage": "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
+    "ParentCommandLine": "\"C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE\" /n \"C:\\Users\\j.doe\\Downloads\\Invoice_2026.docm\"",
+    "IntegrityLevel": "Medium"
+}
