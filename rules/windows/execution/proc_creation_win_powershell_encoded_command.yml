@@ -1,0 +1,32 @@
+title: Encoded PowerShell Command Execution
+id: 5d1ab13d-d5bf-44c7-a209-5696a1b95f3e
+status: experimental
+description: Detects execution of PowerShell with encoded command parameters, commonly used by attackers to hide malicious commands.
+references:
+    - https://attack.mitre.org/techniques/T1059/001/
+author: talhq-x
+date: 2026-12-17
+tags:
+    - attack.execution
+    - attack.t1059.001
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_img:
+        Image|endswith:
+            - '\powershell.exe'
+            - '\pwsh.exe'
+    selection_flags:
+        CommandLine|contains:
+            - ' -enc '
+            - ' -encodedcommand '
+            - ' -ec '
+            - ' -en '
+            - ' /enc '
+            - ' /encodedcommand '
+    condition: selection_img and selection_flags
+falsepositives:
+    - Legitimate administrative scripts using Base64 encoding
+    - Software deployment tools such as SCCM or Intune
+level: medium
