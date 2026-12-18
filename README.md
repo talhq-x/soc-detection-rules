@@ -16,6 +16,12 @@ For each attack technique I study, I include three parts:
 2. **Detection Rule:** A Sigma rule written to catch the behavior.
 3. **Triage Notes:** How to check if the alert is a true positive or a false positive.
 
+## Rules
+
+| Rule | Platform | MITRE ATT&CK | Level | Playbook |
+| :--- | :--- | :--- | :--- | :--- |
+| [Encoded PowerShell Command Execution](rules/windows/execution/proc_creation_win_powershell_encoded_command.yml) | Windows | T1059.001 | Medium | [Triage](playbooks/encoded_powershell_triage.md) |
+
 
 ## Note
 
