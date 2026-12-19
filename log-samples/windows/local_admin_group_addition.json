@@ -1,0 +1,13 @@
+{
+  "EventID": 4732,
+  "Channel": "Security",
+  "TimeCreated": "2026-12-19 14:15:42.108",
+  "Computer": "SRV-FILE-01.corp.local",
+  "SubjectUserName": "svc_backup",
+  "SubjectDomainName": "CORP",
+  "TargetUserName": "Administrators",
+  "TargetDomainName": "Builtin",
+  "TargetSid": "S-1-5-32-544",
+  "MemberName": "CN=support_temp,CN=Users,DC=corp,DC=local",
+  "MemberSid": "S-1-5-21-3623811015-3361044348-30300820-1014"
+}
