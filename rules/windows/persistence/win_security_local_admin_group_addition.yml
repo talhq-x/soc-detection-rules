@@ -1,0 +1,24 @@
+title: User Added to Local Administrators Group
+id: 1fcac243-a756-49bb-8482-808de590f0f3
+status: experimental
+description: Detects when a user account is added to the built-in local Administrators group, which may indicate privilege escalation or persistence.
+references:
+    - https://attack.mitre.org/techniques/T1098/
+author: talhq-x
+date: 2026-12-20
+tags:
+    - attack.persistence
+    - attack.privilege_escalation
+    - attack.t1098
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 4732
+        TargetSid: 'S-1-5-32-544'
+    condition: selection
+falsepositives:
+    - Legitimate IT administration tasks approved through a change ticket
+    - Authorized workstation setup or provisioning by helpdesk
+level: high
