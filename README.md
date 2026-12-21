@@ -21,7 +21,7 @@ For each attack technique I study, I include three parts:
 | Rule | Platform | MITRE ATT&CK | Level | Playbook |
 | :--- | :--- | :--- | :--- | :--- |
 | [Encoded PowerShell Command Execution](rules/windows/execution/proc_creation_win_powershell_encoded_command.yml) | Windows | T1059.001 | Medium | [Triage](playbooks/encoded_powershell_triage.md) |
-
+| [User Added to Local Administrators Group](rules/windows/persistence/win_security_local_admin_group_addition.yml) | Windows | T1098 | High | [Triage](playbooks/local_admin_group_addition_triage.md) |
 
 ## Note
 
