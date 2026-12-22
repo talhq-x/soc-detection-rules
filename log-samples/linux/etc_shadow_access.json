@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-12-22T11:24:05.412Z",
+  "host": "web-srv-01.corp.local",
+  "source": "/var/log/audit/audit.log",
+  "type": "EXECVE",
+  "auid": 1001,
+  "uid": 0,
+  "user": "root",
+  "original_user": "devuser",
+  "pid": 2398,
+  "ppid": 2145,
+  "exe": "/usr/bin/cat",
+  "cwd": "/home/devuser",
+  "argc": 2,
+  "a0": "cat",
+  "a1": "/etc/shadow"
+}
