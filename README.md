@@ -22,6 +22,7 @@ For each attack technique I study, I include three parts:
 | :--- | :--- | :--- | :--- | :--- |
 | [Encoded PowerShell Command Execution](rules/windows/execution/proc_creation_win_powershell_encoded_command.yml) | Windows | T1059.001 | Medium | [Triage](playbooks/encoded_powershell_triage.md) |
 | [User Added to Local Administrators Group](rules/windows/persistence/win_security_local_admin_group_addition.yml) | Windows | T1098 | High | [Triage](playbooks/local_admin_group_addition_triage.md) |
+| [Access to /etc/shadow via Linux Command Line](rules/linux/credential_access/lnx_auditd_etc_shadow_access.yml) | Linux | T1003.008 | High | [Triage](playbooks/etc_shadow_access_triage.md) |
 
 ## Note
 
