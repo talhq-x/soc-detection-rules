@@ -1,0 +1,23 @@
+title: Windows Security Audit Log Cleared
+id: ce9eb658-3b08-4dd8-afda-0b02b1030238
+status: experimental
+description: Detects clearing of the Windows Security Event Log (Event ID 1102), commonly performed by attackers to erase evidence of intrusion.
+references:
+    - https://attack.mitre.org/techniques/T1070/001/
+author: talhq-x
+date: 2026-12-25
+tags:
+    - attack.defense_evasion
+    - attack.t1070.001
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 1102
+        Provider_Name: 'Microsoft-Windows-Eventlog'
+    condition: selection
+falsepositives:
+    - Rare legitimate log maintenance or archiving performed by system administrators
+    - Authorized lab testing or incident response exercises
+level: high
