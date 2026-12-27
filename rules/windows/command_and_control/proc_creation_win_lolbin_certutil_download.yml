@@ -1,0 +1,31 @@
+title: Suspicious File Download via Certutil
+id: c367317b-d324-4abd-b71b-00e24bce538b
+status: experimental
+description: Detects the use of certutil.exe with urlcache or verifyctl flags to download files from remote URLs, a common LOLBin technique.
+references:
+    - https://attack.mitre.org/techniques/T1105/
+    - https://lolbas-project.github.io/lolbas/Binaries/Certutil/
+author: talhq-x
+date: 2026-12-27
+tags:
+    - attack.command_and_control
+    - attack.t1105
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_img:
+        Image|endswith: '\certutil.exe'
+    selection_flags:
+        CommandLine|contains:
+            - 'urlcache'
+            - 'verifyctl'
+    selection_url:
+        CommandLine|contains:
+            - 'http://'
+            - 'https://'
+            - 'ftp://'
+    condition: selection_img and selection_flags and selection_url
+falsepositives:
+    - Rare legitimate certificate troubleshooting or CRL downloads by administrators
+level: high
