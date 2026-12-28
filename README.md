@@ -24,6 +24,7 @@ For each attack technique I study, I include three parts:
 | [User Added to Local Administrators Group](rules/windows/persistence/win_security_local_admin_group_addition.yml) | Windows | T1098 | High | [Triage](playbooks/local_admin_group_addition_triage.md) |
 | [Access to /etc/shadow via Linux Command Line](rules/linux/credential_access/lnx_auditd_etc_shadow_access.yml) | Linux | T1003.008 | High | [Triage](playbooks/etc_shadow_access_triage.md) |
 | [Windows Security Audit Log Cleared](rules/windows/defense_evasion/win_security_audit_log_cleared.yml) | Windows | T1070.001 | High | [Triage](playbooks/security_log_cleared_triage.md) |
+| [Suspicious File Download via Certutil](rules/windows/command_and_control/proc_creation_win_lolbin_certutil_download.yml) | Windows | T1105 | High | [Triage](playbooks/certutil_file_download_triage.md) |
 
 ## Note
 
