@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-12-29T02:41:17.805Z",
+  "host": "app-srv-02.corp.local",
+  "source": "/var/log/audit/audit.log",
+  "type": "PATH",
+  "key": "cron_mod",
+  "auid": 1002,
+  "uid": 0,
+  "user": "root",
+  "original_user": "webadmin",
+  "pid": 4812,
+  "exe": "/usr/bin/bash",
+  "name": "/etc/cron.d/sys_update",
+  "nametype": "CREATE"
+}
