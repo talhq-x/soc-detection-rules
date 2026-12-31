@@ -25,6 +25,7 @@ For each attack technique I study, I include three parts:
 | [Access to /etc/shadow via Linux Command Line](rules/linux/credential_access/lnx_auditd_etc_shadow_access.yml) | Linux | T1003.008 | High | [Triage](playbooks/etc_shadow_access_triage.md) |
 | [Windows Security Audit Log Cleared](rules/windows/defense_evasion/win_security_audit_log_cleared.yml) | Windows | T1070.001 | High | [Triage](playbooks/security_log_cleared_triage.md) |
 | [Suspicious File Download via Certutil](rules/windows/command_and_control/proc_creation_win_lolbin_certutil_download.yml) | Windows | T1105 | High | [Triage](playbooks/certutil_file_download_triage.md) |
+| [Linux Cron Job Creation or Modification](rules/linux/persistence/lnx_auditd_cron_persistence.yml) | Linux | T1053.003 | Medium | [Triage](playbooks/cron_job_persistence_triage.md) |
 
 ## Note
 
