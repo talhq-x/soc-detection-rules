@@ -1,0 +1,13 @@
+{
+  "EventID": 1,
+  "Channel": "Microsoft-Windows-Sysmon/Operational",
+  "UtcTime": "2027-01-01 04:12:09.541",
+  "Computer": "WORKSTATION-04.corp.local",
+  "User": "CORP\\it.support",
+  "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+  "CommandLine": "powershell.exe -Command Set-MpPreference -DisableRealtimeMonitoring $true",
+  "CurrentDirectory": "C:\\Windows\\System32\\",
+  "ParentImage": "C:\\Windows\\System32\\cmd.exe",
+  "ParentCommandLine": "C:\\Windows\\System32\\cmd.exe",
+  "IntegrityLevel": "High"
+}
